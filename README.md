@@ -29,7 +29,6 @@ For developers evaluating small language models. It focuses on whether answers a
 - `ask`: Reference questions and answers.
 - `pauhu_search`: Find reference material.
 - `fetch`: Retrieve source passages.
-- `pauhu_translate`: Translation reference tasks.
 
 ## Example
 
